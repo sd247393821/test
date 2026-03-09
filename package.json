@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@escook/express-joi": "^1.1.1",
+    "@hapi/joi": "^17.1.1",
+    "bcryptjs": "^3.0.2",
+    "cors": "2.8.5",
+    "express": "4.17.1",
+    "express-jwt": "5.3.3",
+    "joi": "17.13.3",
+    "jsonwebtoken": "8.5.1",
+    "mysql": "2.18.1",
+    "mysql2": "^3.14.3"
+  }
+}
